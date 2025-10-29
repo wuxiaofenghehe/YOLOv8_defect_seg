@@ -1,0 +1,177 @@
+﻿  Compiling CUDA source file ..\src\postprocess.cu...
+  Compiling CUDA source file ..\src\preprocess.cu...
+  
+  C:\speedbotpj\pvc300\build>"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.4\bin\nvcc.exe"  --use-local-env -ccbin "C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.40.33807\bin\HostX64\x64" -x cu   -IC:\speedbotpj\pvc300\include -IC:\speedbotpj\pvc300\plugin -I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.4\include" -I"C:\Program Files\TensorRT-8.6.1.6\include" -I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.4\include"     --keep-dir glue_det\x64\Release  -maxrregcount=0   --machine 64 --compile -cudart static -std=c++11 -Xcompiler="/EHsc -Ob2"   -D_WINDOWS -DNDEBUG -DAPI_EXPORTS -D"CMAKE_INTDIR=\"Release\"" -D_MBCS -DALGORITHMSDK_ExXPORTS -DWIN32 -D_WINDOWS -DNDEBUG -DAPI_EXPORTS -D"CMAKE_INTDIR=\"Release\"" -DNOMINMAX -Xcompiler "/EHsc /W3 /nologo /O2 /FS   /MD /GR" -Xcompiler "/Fdglue_det.dir\Release\vc143.pdb" -o glue_det.dir\Release\/src/postprocess.cu.obj "C:\speedbotpj\pvc300\src\postprocess.cu" 
+  
+  C:\speedbotpj\pvc300\build>"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.4\bin\nvcc.exe"  --use-local-env -ccbin "C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.40.33807\bin\HostX64\x64" -x cu   -IC:\speedbotpj\pvc300\include -IC:\speedbotpj\pvc300\plugin -I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.4\include" -I"C:\Program Files\TensorRT-8.6.1.6\include" -I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.4\include"     --keep-dir glue_det\x64\Release  -maxrregcount=0   --machine 64 --compile -cudart static -std=c++11 -Xcompiler="/EHsc -Ob2"   -D_WINDOWS -DNDEBUG -DAPI_EXPORTS -D"CMAKE_INTDIR=\"Release\"" -D_MBCS -DALGORITHMSDK_ExXPORTS -DWIN32 -D_WINDOWS -DNDEBUG -DAPI_EXPORTS -D"CMAKE_INTDIR=\"Release\"" -DNOMINMAX -Xcompiler "/EHsc /W3 /nologo /O2 /FS   /MD /GR" -Xcompiler "/Fdglue_det.dir\Release\vc143.pdb" -o glue_det.dir\Release\preprocess.obj "C:\speedbotpj\pvc300\src\preprocess.cu" 
+C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.4/include\NvInfer.h(6125): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.4/include\NvInfer.h(6125): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+C:\speedbotpj\pvc300\opencv2/stitching/detail/warpers.hpp(235): warning #611-D: overloaded virtual function "cv::detail::PlaneWarper::buildMaps" is only partially overridden in class "cv::detail::AffineWarper"
+    class  AffineWarper : public PlaneWarper
+           ^
+  
+  Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+  
+C:\speedbotpj\pvc300\opencv2/stitching/detail/warpers.hpp(235): warning #611-D: overloaded virtual function "cv::detail::PlaneWarper::warp" is only partially overridden in class "cv::detail::AffineWarper"
+    class  AffineWarper : public PlaneWarper
+           ^
+  
+C:\speedbotpj\pvc300\opencv2/stitching/detail/blenders.hpp(100): warning #611-D: overloaded virtual function "cv::detail::Blender::prepare" is only partially overridden in class "cv::detail::FeatherBlender"
+    class  FeatherBlender : public Blender
+           ^
+  
+C:\speedbotpj\pvc300\opencv2/stitching/detail/blenders.hpp(127): warning #611-D: overloaded virtual function "cv::detail::Blender::prepare" is only partially overridden in class "cv::detail::MultiBandBlender"
+    class  MultiBandBlender : public Blender
+           ^
+  
+C:\speedbotpj\pvc300\opencv2/stitching/detail/warpers.hpp(235): warning #611-D: overloaded virtual function "cv::detail::PlaneWarper::buildMaps" is only partially overridden in class "cv::detail::AffineWarper"
+    class  AffineWarper : public PlaneWarper
+           ^
+  
+  Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+  
+C:\speedbotpj\pvc300\opencv2/stitching/detail/warpers.hpp(235): warning #611-D: overloaded virtual function "cv::detail::PlaneWarper::warp" is only partially overridden in class "cv::detail::AffineWarper"
+    class  AffineWarper : public PlaneWarper
+           ^
+  
+C:\speedbotpj\pvc300\opencv2/stitching/detail/blenders.hpp(100): warning #611-D: overloaded virtual function "cv::detail::Blender::prepare" is only partially overridden in class "cv::detail::FeatherBlender"
+    class  FeatherBlender : public Blender
+           ^
+  
+C:\speedbotpj\pvc300\opencv2/stitching/detail/blenders.hpp(127): warning #611-D: overloaded virtual function "cv::detail::Blender::prepare" is only partially overridden in class "cv::detail::MultiBandBlender"
+    class  MultiBandBlender : public Blender
+           ^
+  
+C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.4/include\NvInfer.h(6125): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.4/include\NvInfer.h(6125): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+C:\speedbotpj\pvc300\opencv2/stitching/detail/warpers.hpp(235): warning #611-D: overloaded virtual function "cv::detail::PlaneWarper::buildMaps" is only partially overridden in class "cv::detail::AffineWarper"
+    class  AffineWarper : public PlaneWarper
+           ^
+  
+  Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+  
+C:\speedbotpj\pvc300\opencv2/stitching/detail/warpers.hpp(235): warning #611-D: overloaded virtual function "cv::detail::PlaneWarper::warp" is only partially overridden in class "cv::detail::AffineWarper"
+    class  AffineWarper : public PlaneWarper
+           ^
+  
+C:\speedbotpj\pvc300\opencv2/stitching/detail/blenders.hpp(100): warning #611-D: overloaded virtual function "cv::detail::Blender::prepare" is only partially overridden in class "cv::detail::FeatherBlender"
+    class  FeatherBlender : public Blender
+           ^
+  
+C:\speedbotpj\pvc300\opencv2/stitching/detail/blenders.hpp(127): warning #611-D: overloaded virtual function "cv::detail::Blender::prepare" is only partially overridden in class "cv::detail::MultiBandBlender"
+    class  MultiBandBlender : public Blender
+           ^
+  
+C:\speedbotpj\pvc300\opencv2/stitching/detail/warpers.hpp(235): warning #611-D: overloaded virtual function "cv::detail::PlaneWarper::buildMaps" is only partially overridden in class "cv::detail::AffineWarper"
+    class  AffineWarper : public PlaneWarper
+           ^
+  
+  Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+  
+C:\speedbotpj\pvc300\opencv2/stitching/detail/warpers.hpp(235): warning #611-D: overloaded virtual function "cv::detail::PlaneWarper::warp" is only partially overridden in class "cv::detail::AffineWarper"
+    class  AffineWarper : public PlaneWarper
+           ^
+  
+CUDACOMPILE : nvcc warning : The -std=c++11 flag is not supported with the configured host compiler. Flag will be ignored.
+  postprocess.cu
+C:\speedbotpj\pvc300\opencv2/stitching/detail/blenders.hpp(100): warning #611-D: overloaded virtual function "cv::detail::Blender::prepare" is only partially overridden in class "cv::detail::FeatherBlender"
+    class  FeatherBlender : public Blender
+           ^
+  
+C:\speedbotpj\pvc300\opencv2/stitching/detail/blenders.hpp(127): warning #611-D: overloaded virtual function "cv::detail::Blender::prepare" is only partially overridden in class "cv::detail::MultiBandBlender"
+    class  MultiBandBlender : public Blender
+           ^
+  
+CUDACOMPILE : nvcc warning : The -std=c++11 flag is not supported with the configured host compiler. Flag will be ignored.
+  preprocess.cu
+  tmpxft_00006364_00000000-7_postprocess.cudafe1.cpp
+C:\speedbotpj\pvc300\src\postprocess.cu(76): warning C4244: “初始化”: 从“float”转换到“int”，可能丢失数据
+C:\speedbotpj\pvc300\src\postprocess.cu(82): warning C4244: “初始化”: 从“float”转换到“int”，可能丢失数据
+  tmpxft_000054a4_00000000-7_preprocess.cudafe1.cpp
+C:\speedbotpj\pvc300\src\preprocess.cu(106): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+C:\speedbotpj\pvc300\src\preprocess.cu(109): warning C4244: “=”: 从“double”转换到“float”，可能丢失数据
+C:\speedbotpj\pvc300\src\preprocess.cu(118): warning C4244: “初始化”: 从“float”转换到“int”，可能丢失数据
+cl : 命令行  warning D9002: 忽略未知选项“-std=c++11”
+  glue_seg.cpp
+C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.4\include\NvInfer.h(6125,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+C:\speedbotpj\pvc300\include\logging.h(74,33): warning C4996: 'localtime': This function or variable may be unsafe. Consider using localtime_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\speedbotpj\pvc300\include\utils.h(8,15): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+C:\speedbotpj\pvc300\include\utils.h(9,15): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+C:\speedbotpj\pvc300\include\utils.h(12,17): warning C4244: “=”: 从“float”转换到“int”，可能丢失数据
+C:\speedbotpj\pvc300\include\utils.h(16,17): warning C4244: “=”: 从“float”转换到“int”，可能丢失数据
+C:\speedbotpj\pvc300\glue_seg.cpp(69,14): warning C4244: “初始化”: 从“float”转换到“int”，可能丢失数据
+C:\speedbotpj\pvc300\glue_seg.cpp(133,15): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+C:\speedbotpj\pvc300\glue_seg.cpp(134,15): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+C:\speedbotpj\pvc300\glue_seg.cpp(137,17): warning C4244: “=”: 从“float”转换到“int”，可能丢失数据
+C:\speedbotpj\pvc300\glue_seg.cpp(142,17): warning C4244: “=”: 从“float”转换到“int”，可能丢失数据
+C:\speedbotpj\pvc300\glue_seg.cpp(299,14): warning C4305: “初始化”: 从“double”到“float”截断
+C:\speedbotpj\pvc300\glue_seg.cpp(352,76): warning C4305: “参数”: 从“double”到“float”截断
+C:\speedbotpj\pvc300\glue_seg.cpp(387,68): warning C4267: “参数”: 从“size_t”转换到“int”，可能丢失数据
+  block.cpp
+C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.4\include\NvInfer.h(6125,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+C:\speedbotpj\pvc300\plugin\yololayer.h(7,36): warning C4275: 非 dll 接口 class“nvinfer1::IPluginV2IOExt”用作 dll 接口 class“nvinfer1::YoloLayerPlugin”的基
+C:\speedbotpj\pvc300\plugin\yololayer.h(82,38): warning C4275: 非 dll 接口 class“nvinfer1::IPluginCreator”用作 dll 接口 class“nvinfer1::YoloPluginCreator”的基
+C:\speedbotpj\pvc300\plugin\yololayer.h(104,17): warning C4251: “nvinfer1::YoloPluginCreator::mNamespace”:“std::basic_string<char,std::char_traits<char>,std::allocator<char>>”需要有 dll 接口以供“nvinfer1::YoloPluginCreator”的客户端使用
+C:\speedbotpj\pvc300\plugin\yololayer.h(106,37): warning C4251: “nvinfer1::YoloPluginCreator::mPluginAttributes”:“std::vector<nvinfer1::PluginField,std::allocator<nvinfer1::PluginField>>”需要有 dll 接口以供“nvinfer1::YoloPluginCreator”的客户端使用
+C:\speedbotpj\pvc300\src\block.cpp(46,13): warning C4244: “初始化”: 从“int64_t”转换到“int”，可能丢失数据
+C:\speedbotpj\pvc300\src\block.cpp(83,104): warning C4305: “参数”: 从“double”到“float”截断
+C:\speedbotpj\pvc300\src\block.cpp(109,12): warning C4244: “初始化”: 从“float”转换到“int”，可能丢失数据
+C:\speedbotpj\pvc300\src\block.cpp(232,23): warning C4244: “=”: 从“float”转换到“_Ty”，可能丢失数据
+C:\speedbotpj\pvc300\src\block.cpp(232,23): warning C4244:         with
+C:\speedbotpj\pvc300\src\block.cpp(232,23): warning C4244:         [
+C:\speedbotpj\pvc300\src\block.cpp(232,23): warning C4244:             _Ty=int
+C:\speedbotpj\pvc300\src\block.cpp(232,23): warning C4244:         ]
+C:\speedbotpj\pvc300\src\block.cpp(247,43): warning C4267: “=”: 从“size_t”转换到“int32_t”，可能丢失数据
+C:\speedbotpj\pvc300\src\block.cpp(265,102): warning C4267: “参数”: 从“size_t”转换到“int32_t”，可能丢失数据
+  model.cpp
+C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.4\include\NvInfer.h(6125,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+C:\speedbotpj\pvc300\src\model.cpp(17,11): warning C4244: “初始化”: 从“float”转换到“int”，可能丢失数据
+C:\speedbotpj\pvc300\src\model.cpp(38,32): warning C4244: “初始化”: 从“int64_t”转换到“int”，可能丢失数据
+C:\speedbotpj\pvc300\src\model.cpp(72,47): warning C4244: “=”: 从“int64_t”转换到“int”，可能丢失数据
+C:\speedbotpj\pvc300\src\model.cpp(79,22): warning C4244: “初始化”: 从“int64_t”转换到“int”，可能丢失数据
+  正在生成代码...
+cl : 命令行  warning D9002: 忽略未知选项“-std=c++11”
+  postprocess.cpp
+C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.4\include\NvInfer.h(6125,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+C:\speedbotpj\pvc300\include\utils.h(8,15): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+C:\speedbotpj\pvc300\include\utils.h(9,15): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+C:\speedbotpj\pvc300\include\utils.h(12,17): warning C4244: “=”: 从“float”转换到“int”，可能丢失数据
+C:\speedbotpj\pvc300\include\utils.h(16,17): warning C4244: “=”: 从“float”转换到“int”，可能丢失数据
+C:\speedbotpj\pvc300\src\postprocess.cpp(6,15): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+C:\speedbotpj\pvc300\src\postprocess.cpp(7,15): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+C:\speedbotpj\pvc300\src\postprocess.cpp(38,15): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+C:\speedbotpj\pvc300\src\postprocess.cpp(39,15): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+C:\speedbotpj\pvc300\src\postprocess.cpp(134,23): warning C4244: “初始化”: 从“const float”转换到“int”，可能丢失数据
+C:\speedbotpj\pvc300\src\postprocess.cpp(207,15): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+C:\speedbotpj\pvc300\src\postprocess.cpp(208,15): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+C:\speedbotpj\pvc300\src\postprocess.cpp(211,17): warning C4244: “=”: 从“float”转换到“int”，可能丢失数据
+C:\speedbotpj\pvc300\src\postprocess.cpp(215,17): warning C4244: “=”: 从“float”转换到“int”，可能丢失数据
+C:\speedbotpj\pvc300\src\postprocess.cpp(242,77): warning C4244: “=”: 从“_Tp”转换到“_Tp”，可能丢失数据
+C:\speedbotpj\pvc300\src\postprocess.cpp(242,77): warning C4244:         with
+C:\speedbotpj\pvc300\src\postprocess.cpp(242,77): warning C4244:         [
+C:\speedbotpj\pvc300\src\postprocess.cpp(242,77): warning C4244:             _Tp=double
+C:\speedbotpj\pvc300\src\postprocess.cpp(242,77): warning C4244:         ]
+C:\speedbotpj\pvc300\src\postprocess.cpp(242,77): warning C4244:         and
+C:\speedbotpj\pvc300\src\postprocess.cpp(242,77): warning C4244:         [
+C:\speedbotpj\pvc300\src\postprocess.cpp(242,77): warning C4244:             _Tp=uchar
+C:\speedbotpj\pvc300\src\postprocess.cpp(242,77): warning C4244:         ]
+C:\speedbotpj\pvc300\src\postprocess.cpp(243,77): warning C4244: “=”: 从“_Tp”转换到“_Tp”，可能丢失数据
+C:\speedbotpj\pvc300\src\postprocess.cpp(243,77): warning C4244:         with
+C:\speedbotpj\pvc300\src\postprocess.cpp(243,77): warning C4244:         [
+C:\speedbotpj\pvc300\src\postprocess.cpp(243,77): warning C4244:             _Tp=double
+C:\speedbotpj\pvc300\src\postprocess.cpp(243,77): warning C4244:         ]
+C:\speedbotpj\pvc300\src\postprocess.cpp(243,77): warning C4244:         and
+C:\speedbotpj\pvc300\src\postprocess.cpp(243,77): warning C4244:         [
+C:\speedbotpj\pvc300\src\postprocess.cpp(243,77): warning C4244:             _Tp=uchar
+C:\speedbotpj\pvc300\src\postprocess.cpp(243,77): warning C4244:         ]
+C:\speedbotpj\pvc300\src\postprocess.cpp(244,77): warning C4244: “=”: 从“_Tp”转换到“_Tp”，可能丢失数据
+C:\speedbotpj\pvc300\src\postprocess.cpp(244,77): warning C4244:         with
+C:\speedbotpj\pvc300\src\postprocess.cpp(244,77): warning C4244:         [
+C:\speedbotpj\pvc300\src\postprocess.cpp(244,77): warning C4244:             _Tp=double
+C:\speedbotpj\pvc300\src\postprocess.cpp(244,77): warning C4244:         ]
+C:\speedbotpj\pvc300\src\postprocess.cpp(244,77): warning C4244:         and
+C:\speedbotpj\pvc300\src\postprocess.cpp(244,77): warning C4244:         [
+C:\speedbotpj\pvc300\src\postprocess.cpp(244,77): warning C4244:             _Tp=uchar
+C:\speedbotpj\pvc300\src\postprocess.cpp(244,77): warning C4244:         ]
+    正在创建库 C:/speedbotpj/pvc300/build/Release/glue_det.lib 和对象 C:/speedbotpj/pvc300/build/Release/glue_det.exp
+  glue_det.vcxproj -> C:\speedbotpj\pvc300\build\Release\glue_det.exe

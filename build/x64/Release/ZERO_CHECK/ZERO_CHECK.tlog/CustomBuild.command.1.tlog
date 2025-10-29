@@ -1,0 +1,10 @@
+^C:\SPEEDBOTPJ\PVC300\BUILD\CMAKEFILES\847CA027C5D960EB69FEFBB6AF735F54\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/speedbotpj/pvc300 -BC:/speedbotpj/pvc300/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/speedbotpj/pvc300/build/pvc300.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

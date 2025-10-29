@@ -1,0 +1,8 @@
+{
+  "imagePath": "../images",
+  "modelPath": "../weights/bs_8_yolov8s.engine",
+  "jsonDir": "../jsonfile",
+  "NmsThresh": 0.45,
+  "ConfThresh": 0.5,
+  "batchSize": 8
+}

@@ -1,0 +1,83 @@
+﻿  Compiling CUDA source file ..\plugin\yololayer.cu...
+  
+  C:\speedbotpj\pvc300\build>"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.4\bin\nvcc.exe"  --use-local-env -ccbin "C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.40.33807\bin\HostX64\x64" -x cu   -IC:\speedbotpj\pvc300\include -IC:\speedbotpj\pvc300\plugin -I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.4\include" -I"C:\Program Files\TensorRT-8.6.1.6\include" -I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.4\include"     --keep-dir myplugins\x64\Release  -maxrregcount=0   --machine 64 --compile -cudart static -std=c++11 -Xcompiler="/EHsc -Ob2"   -D_WINDOWS -DNDEBUG -DAPI_EXPORTS -D"CMAKE_INTDIR=\"Release\"" -Dmyplugins_EXPORTS -D_WINDLL -D_MBCS -D"CMAKE_INTDIR=\"Release\"" -Dmyplugins_EXPORTS -Xcompiler "/EHsc /W3 /nologo /O2 /FS   /MD /GR" -Xcompiler "/Fdmyplugins.dir\Release\vc143.pdb" -o myplugins.dir\Release\yololayer.obj "C:\speedbotpj\pvc300\plugin\yololayer.cu" 
+C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.4/include\NvInfer.h(6125): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+C:\speedbotpj\pvc300\plugin\yololayer.h(7): warning #1388-D: base class dllexport/dllimport specification differs from that of the derived class
+    class __declspec(dllexport) YoloLayerPlugin : public IPluginV2IOExt {
+                                                         ^
+  
+  Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+  
+C:\speedbotpj\pvc300\plugin\yololayer.h(60): warning #997-D: function "nvinfer1::IPluginV2Ext::configurePlugin(const nvinfer1::Dims *, int32_t, const nvinfer1::Dims *, int32_t, const nvinfer1::DataType *, const nvinfer1::DataType *, const bool *, const bool *, nvinfer1::PluginFormat, int32_t)" is hidden by "nvinfer1::YoloLayerPlugin::configurePlugin" -- virtual function override intended?
+        void configurePlugin(PluginTensorDesc const* in, int32_t nbInput, PluginTensorDesc const* out,
+             ^
+  
+C:\speedbotpj\pvc300\plugin\yololayer.h(82): warning #1388-D: base class dllexport/dllimport specification differs from that of the derived class
+    class __declspec(dllexport) YoloPluginCreator : public IPluginCreator {
+                                                           ^
+  
+C:\speedbotpj\pvc300\plugin\yololayer.h(104): warning #1394-D: field of class type without a DLL interface used in a class with a DLL interface
+        std::string mNamespace;
+                    ^
+  
+C:\speedbotpj\pvc300\plugin\yololayer.cu(295): warning #1390-D: dllexport/dllimport conflict with "nvinfer1::YoloPluginCreator::mFC" (declared at line 295); dllexport assumed
+    PluginFieldCollection YoloPluginCreator::mFC{};
+                                             ^
+  
+C:\speedbotpj\pvc300\plugin\yololayer.cu(296): warning #1390-D: dllexport/dllimport conflict with "nvinfer1::YoloPluginCreator::mPluginAttributes" (declared at line 296); dllexport assumed
+    std::vector<PluginField> YoloPluginCreator::mPluginAttributes;
+                                                ^
+  
+C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.4/include\NvInfer.h(6125): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+C:\speedbotpj\pvc300\plugin\yololayer.h(7): warning #1388-D: base class dllexport/dllimport specification differs from that of the derived class
+    class __declspec(dllexport) YoloLayerPlugin : public IPluginV2IOExt {
+                                                         ^
+  
+  Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+  
+C:\speedbotpj\pvc300\plugin\yololayer.h(60): warning #997-D: function "nvinfer1::IPluginV2Ext::configurePlugin(const nvinfer1::Dims *, int32_t, const nvinfer1::Dims *, int32_t, const nvinfer1::DataType *, const nvinfer1::DataType *, const __nv_bool *, const __nv_bool *, nvinfer1::PluginFormat, int32_t)" is hidden by "nvinfer1::YoloLayerPlugin::configurePlugin" -- virtual function override intended?
+        void configurePlugin(PluginTensorDesc const* in, int32_t nbInput, PluginTensorDesc const* out,
+             ^
+  
+C:\speedbotpj\pvc300\plugin\yololayer.h(82): warning #1388-D: base class dllexport/dllimport specification differs from that of the derived class
+    class __declspec(dllexport) YoloPluginCreator : public IPluginCreator {
+                                                           ^
+  
+C:\speedbotpj\pvc300\plugin\yololayer.h(104): warning #1394-D: field of class type without a DLL interface used in a class with a DLL interface
+        std::string mNamespace;
+                    ^
+  
+C:\speedbotpj\pvc300\plugin\yololayer.cu(54): warning #177-D: variable "a" was declared but never referenced
+        const char *d = reinterpret_cast<const char*>(data), *a = d;
+                                                              ^
+  
+C:\speedbotpj\pvc300\plugin\yololayer.cu(76): warning #177-D: variable "a" was declared but never referenced
+        char *d = static_cast<char*>(buffer), *a = d;
+                                               ^
+  
+C:\speedbotpj\pvc300\plugin\yololayer.cu(295): warning #1390-D: dllexport/dllimport conflict with "nvinfer1::YoloPluginCreator::mFC" (declared at line 295); dllexport assumed
+    PluginFieldCollection YoloPluginCreator::mFC{};
+                                             ^
+  
+C:\speedbotpj\pvc300\plugin\yololayer.cu(296): warning #1390-D: dllexport/dllimport conflict with "nvinfer1::YoloPluginCreator::mPluginAttributes" (declared at line 296); dllexport assumed
+    std::vector<PluginField> YoloPluginCreator::mPluginAttributes;
+                                                ^
+  
+CUDACOMPILE : nvcc warning : The -std=c++11 flag is not supported with the configured host compiler. Flag will be ignored.
+  yololayer.cu
+  tmpxft_000046b8_00000000-7_yololayer.cudafe1.cpp
+C:\speedbotpj\pvc300\plugin\yololayer.h(7): warning C4275: 非 dll 接口 class“nvinfer1::IPluginV2IOExt”用作 dll 接口 class“nvinfer1::YoloLayerPlugin”的基
+  C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.4\include\NvInferRuntimePlugin.h(611): note: 参见“nvinfer1::IPluginV2IOExt”的声明
+  C:\speedbotpj\pvc300\plugin\yololayer.h(7): note: 参见“nvinfer1::YoloLayerPlugin”的声明
+C:\speedbotpj\pvc300\plugin\yololayer.h(82): warning C4275: 非 dll 接口 class“nvinfer1::IPluginCreator”用作 dll 接口 class“nvinfer1::YoloPluginCreator”的基
+  C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.4\include\NvInferRuntimePlugin.h(802): note: 参见“nvinfer1::IPluginCreator”的声明
+  C:\speedbotpj\pvc300\plugin\yololayer.h(82): note: 参见“nvinfer1::YoloPluginCreator”的声明
+C:\speedbotpj\pvc300\plugin\yololayer.h(104): warning C4251: “nvinfer1::YoloPluginCreator::mNamespace”:“std::basic_string<char,std::char_traits<char>,std::allocator<char>>”需要有 dll 接口以供“nvinfer1::YoloPluginCreator”的客户端使用
+  C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.40.33807\include\xstring(2337): note: 参见“std::basic_string<char,std::char_traits<char>,std::allocator<char>>”的声明
+C:\speedbotpj\pvc300\plugin\yololayer.h(106): warning C4251: “nvinfer1::YoloPluginCreator::mPluginAttributes”:“std::vector<nvinfer1::PluginField,std::allocator<nvinfer1::PluginField>>”需要有 dll 接口以供“nvinfer1::YoloPluginCreator”的客户端使用
+  C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.40.33807\include\vector(429): note: 参见“std::vector<nvinfer1::PluginField,std::allocator<nvinfer1::PluginField>>”的声明
+C:\speedbotpj\pvc300\plugin\yololayer.cu(277): warning C4018: “<”: 有符号/无符号不匹配
+C:\speedbotpj\pvc300\plugin\yololayer.cu(300): warning C4267: “=”: 从“size_t”转换到“int32_t”，可能丢失数据
+C:\speedbotpj\pvc300\plugin\yololayer.cu(323): warning C4244: “初始化”: 从“const int”转换到“float”，可能丢失数据
+    正在创建库 C:/speedbotpj/pvc300/build/Release/myplugins.lib 和对象 C:/speedbotpj/pvc300/build/Release/myplugins.exp
+  myplugins.vcxproj -> C:\speedbotpj\pvc300\build\Release\myplugins.dll
